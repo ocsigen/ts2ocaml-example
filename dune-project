@@ -1,4 +1,4 @@
-(lang dune 3.20)
+(lang dune 3.24)
 (name example)
 
 (generate_opam_files true)
@@ -19,7 +19,7 @@
   gen_js_api
   js_of_ocaml-compiler
   (ocaml-lsp-server :with-dev-setup)
-  (ocamlformat (and :with-dev-setup (= 0.29.0)))))
+  (ocamlformat (and :with-dev-setup (= 0.30.0)))))
 
 (pin
  (package (name ts2ocaml-jsoo-stdlib))

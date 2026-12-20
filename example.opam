@@ -8,14 +8,14 @@ license: "ISC"
 homepage: "https://github.com/ocsigen/ts2ocaml-example"
 bug-reports: "https://github.com/ocsigen/ts2ocaml-example/issues"
 depends: [
-  "dune" {>= "3.20"}
+  "dune" {>= "3.24"}
   "ocaml" {< "5.0"}
   "ts2ocaml-jsoo-stdlib"
   "ojs"
   "gen_js_api"
   "js_of_ocaml-compiler"
   "ocaml-lsp-server" {with-dev-setup}
-  "ocamlformat" {with-dev-setup & = "0.29.0"}
+  "ocamlformat" {with-dev-setup & = "0.30.0"}
   "odoc" {with-doc}
 ]
 build: [
